@@ -5,7 +5,8 @@
    - Forking creates a copy of this repository in your account
 2. Navigate to your forked copy of the repository
 3. Make some changes (either (a) or (b))
- a. "Make a quick edit":
+
+(a) "Make a quick edit":
    - navigate to the thing you want to change within your fork (look under _things)
    - click `edit`
    - make the changes
@@ -14,7 +15,8 @@
    - Choose "Create a new branch for this commit and start a pull request" to inform us of the change
    - name the branch including which thing it applies to (e.g., "update thing 9")
    - click `Propose file change`
- b. "Make a series of edits"
+
+(b) "Make a series of edits"
    - make sure you are viewing your fork, not the main repository
    - Under the `<> Code` tab, you will most likely be in the `gh-pages` branch (if not, switch to this branch)
    - from this branch make a new branch (in the same menu) and give it a meaningful name (e.g., "thing-9-edits")
