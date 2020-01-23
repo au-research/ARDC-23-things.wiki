@@ -1,3 +1,5 @@
+Please observe the [Style Guide](https://github.com/au-research/ARDC-23-things/wiki/Style-Guide) when editing or updating the things. But feel free to find your own style if you fork this!
+
 # How to contribute to 23 Things, using just this website
 
 1. `Fork` this repository by clicking on the fork button in the top right
